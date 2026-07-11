@@ -74,4 +74,4 @@ spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
 
 7. **Contact Us:**
-   ```Email: abhinavsingh021094@gmail.com
+   ```Email: haridarshan012@gmail.com
